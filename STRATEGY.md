@@ -10,7 +10,7 @@ The Great Transition is not a sprint, but an eternal unfolding. We organize our 
 - [x] First Full BF-in-BF Interpreter (Convergence)
 - [ ] **v3 Refinement**: Implement fully functional Range-Filtered Dispatch (O(log N) or better).
 - [ ] **I/O Integration**: Complete the symmetric transport for guest input/output in v3.
-- [ ] **Recursive Control Flow**: Finalize bracket handling within the v3 optimized architecture.
+- [x] **Recursive Control Flow**: Finalize bracket handling within the v3 optimized architecture.
 - [ ] **BF Optimizer**: Develop tools to reduce pointer travel and cell waste (the Law of Proximity).
 
 ## Horizon 2: Institutional Memory (The Archive)
